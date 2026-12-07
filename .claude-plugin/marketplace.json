@@ -1,0 +1,19 @@
+{
+  "name": "geosql",
+  "description": "GeoSQL plugin by Dekart: geospatial SQL and interactive maps for Claude.",
+  "owner": {
+    "name": "Dekart XYZ",
+    "email": "support@dekart.xyz",
+    "url": "https://dekart.xyz"
+  },
+  "plugins": [
+    {
+      "name": "geosql",
+      "source": "./",
+      "description": "Geospatial SQL and maps for BigQuery, Snowflake, DuckDB, Wherobots and Postgres: discovers Overture Maps and warehouse schemas, writes cost-safe SQL with a dry-run budget check, validates results and renders them on an interactive Dekart map through the GeoSQL MCP tools or the dekart CLI.",
+      "category": "location",
+      "homepage": "https://github.com/dekart-xyz/geosql",
+      "version": "0.41.0"
+    }
+  ]
+}
